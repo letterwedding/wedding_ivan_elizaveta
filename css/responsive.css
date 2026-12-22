@@ -1,0 +1,159 @@
+@media (max-width:480px){
+  :root{--mobile-scale:calc(100vw / 320px)}
+
+  .site-section{
+    width:100%;
+    max-width:480px;
+    margin:0 auto;
+  }
+
+  .site-section:not(.rsvp):not(.desktop-notice){
+    overflow:hidden;
+  }
+
+  .site-section .artboard:not(.artboard-flex),
+  .site-section .artboard:not(.artboard-flex) .carrier,
+  .site-section .artboard:not(.artboard-flex) .filter{
+    width:320px!important;
+    max-width:none!important;
+  }
+
+  .artboard{
+    transform:scale(var(--mobile-scale));
+    transform-origin:top left;
+  }
+
+  .hero{height:189.6875vw}
+  .invitation{height:253.125vw}
+  .location{height:205.9375vw}
+  .schedule{height:187.5vw}
+  .dress-code{height:127.5vw}
+  .dress-preview{height:148.4375vw}
+  .wishes-title{height:62.5vw}
+  .wishes-note{height:62.5vw}
+  .countdown{height:168.75vw}
+
+  .hero .artboard,.hero .carrier,.hero .filter{height:607px!important}
+  .invitation .artboard,.invitation .carrier,.invitation .filter{height:810px!important}
+  .location .artboard,.location .carrier,.location .filter{height:659px!important}
+  .schedule .artboard,.schedule .carrier,.schedule .filter{height:600px!important}
+  .dress-code .artboard,.dress-code .carrier,.dress-code .filter{height:408px!important}
+  .dress-preview .artboard,.dress-preview .carrier,.dress-preview .filter{height:475px!important}
+  .wishes-title .artboard,.wishes-title .carrier,.wishes-title .filter{height:200px!important}
+  .wishes-note .artboard,.wishes-note .carrier,.wishes-note .filter{height:200px!important}
+  .countdown .artboard,.countdown .carrier,.countdown .filter{height:540px!important}
+
+  .invitation .el-12 .atom,
+  .location .el-8 .atom,
+  .location .el-10 .atom,
+  .location .el-11 .atom,
+  .location .el-13 .atom,
+  .location .el-14 .atom,
+  .location .el-17 .atom,
+  .schedule .el-4 .atom,
+  .schedule .el-6 .atom,
+  .schedule .el-8 .atom,
+  .schedule .el-10 .atom,
+  .dress-code .el-2 .atom,
+  .dress-code .el-3 .atom,
+  .dress-code .el-4 .atom,
+  .countdown .el-2 .atom,
+  .countdown .el-3 .atom,
+  .countdown .el-4 .atom,
+  .countdown .el-5 .atom{
+    font-family:var(--font-body);
+    font-weight:300;
+  }
+
+  .invitation .el-12{
+    left:20px;
+    width:280px;
+  }
+
+  .location .el-9 .atom,
+  .location .el-12 .atom,
+  .wishes-note .el-1 .atom{
+    font-family:var(--font-serif);
+    font-weight:400;
+  }
+
+  .dress-preview.is-open{
+    position:fixed;
+    inset:0;
+    z-index:1000;
+    display:flex;
+    width:100%;
+    height:100dvh!important;
+    max-width:none;
+    overflow:hidden;
+    background:rgba(255,255,255,.72);
+    -webkit-backdrop-filter:blur(4px);
+    backdrop-filter:blur(4px);
+  }
+
+  .dress-preview.is-open .artboard{
+    position:absolute;
+    top:calc(50% - 74.21875vw);
+    left:0;
+  }
+
+  .dress-preview-close{
+    position:absolute;
+    top:18px;
+    right:18px;
+    z-index:2;
+    width:42px;
+    height:42px;
+    border:0;
+    background:transparent;
+  }
+
+  .dress-preview-close::before,
+  .dress-preview-close::after{
+    content:"";
+    position:absolute;
+    top:20px;
+    left:9px;
+    width:24px;
+    height:1px;
+    background:#1d1d1d;
+  }
+
+  .dress-preview-close::before{transform:rotate(45deg)}
+  .dress-preview-close::after{transform:rotate(-45deg)}
+}
+
+@media (max-width: 480px) {
+  .hero .el-2 { left: 0; width: 320px; }
+  .hero .el-6 { filter: none; }
+  .schedule .artboard, .schedule .carrier, .schedule .filter { height: 730px !important; }
+  .dress-code .artboard, .dress-code .carrier, .dress-code .filter { height: 270px !important; }
+  .dress-code .el-4 { left: 22px; width: 276px; }
+  .timeline {
+    position: absolute;
+    z-index: 4;
+    inset: 139px 16px auto;
+    display: grid;
+    gap: 24px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+    color: white;
+  }
+  .timeline strong { font: 400 29px/1.18 var(--font-display); }
+  .timeline h3 { margin: 4px 0; font: 400 18px/1.2 var(--font-serif); }
+  .timeline p { font: 300 11px/1.5 var(--font-body); }
+  .countdown :is(.el-10, .el-11, .el-12) { width: 116px; }
+  .countdown .el-10 { left: 5px; top: 64px; }
+  .countdown .el-11 { left: 199px; top: 60px; }
+  .countdown .el-12 { left: 102px; top: 36px; }
+  .countdown :is(.el-10, .el-11, .el-12) img {
+    height: 153px;
+    object-fit: cover;
+    border: 5px solid #f7f4eb;
+    border-bottom-width: 14px;
+    box-shadow: 0 2px 6px #302a212e;
+  }
+  .guest-form button:disabled { opacity: .65; cursor: wait; }
+}
